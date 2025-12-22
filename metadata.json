@@ -1,0 +1,7 @@
+{
+  "name": "12.23版本【What‘s eating today？妈，今吃啥】",
+  "description": "跟着妈妈买好菜：支持身体状态测算、长期病状提醒、实时GPS定位及当季当地食材精准推荐。",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
