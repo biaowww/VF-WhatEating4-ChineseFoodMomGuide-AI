@@ -1,7 +1,6 @@
 <div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
+<img width="850" height="460" alt="GHBanner" src="https://github.com/Vannifaye/VF-WhatEating4-ChineseFoodMomGuide-AI/blob/af00fc9e991267e0510365640d0939e9318c9e75/%E5%B1%8F%E5%B9%95%E6%88%AA%E5%9B%BE%202025-12-23%20010226.png" />
 </div>
-
 <!-- 开源协议 / License -->
 <div align="center">
 
@@ -14,7 +13,9 @@ Feel free to open issues & PRs—let’s make moms worry less and kids eat bette
 </div>
 
 # Run and deploy your AI Studio app
-
+<div align="center">
+<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
+</div>
 This contains everything you need to run your app locally.
 > 本仓库包含「妈，吃啥？」小程序的 **AI Studio 原型** 与 **生产级双端代码**。  
 > 在线预览原型 👉 
@@ -72,19 +73,61 @@ View your app in AI Studio: https://ai.studio/apps/drive/1ds3Omr2dMUvY3Dlt12CQpF
 ## 1. 产品故事 | 1. Story
 
 **中文**  
-北漂小王 18:30 路过菜市场，打开「妈，吃啥？」→ 点“当季番茄” → 再点“减脂”，立刻出现「番茄鸡胸丸」套餐：  
-- AI 提醒“再买 200 g 鸡胸即可”  
-- 菜篮子自动勾对家里剩余的洋葱  
+目前版本：
+在外漂泊的碗同学在18:30 路过菜市场，打开「妈，吃啥？」→ 点“肉类” → 再点“牛肉”→ “牛腩” → 烹饪方式“烧”，立刻出现「番茄烧牛腩」食谱：  
+- 食谱有相关的叨叨和内容介绍
+- 点击食谱会有需要购买的买菜清单
+- 上滑清单有制作的详情页
+- 可以添加到菜单
+- 划掉买了的菜
+- 添加到心头好收藏
+智能妈妈会根据你填写的个人信息（名字称呼、年龄、身高、体重以及填写一些忌口或者病症或者你想要减肥等等的想法）来为宝贝你量身做食谱：
+- 有健身减肥的套餐建议
+- 食疗的一些科普内容
+- 一人吃哪些比较合适
+- 多个人需要多少菜
+- 一些做饭小知识
+- 生病时候需要怎么吃
+- 等等
+优化版本：
+更加高效智能！
+在外漂泊的碗同学在18:30 路过菜市场，打开「妈，吃啥？」→ 点“肉类” → 再点“牛肉”→ “牛腩” → 烹饪方式“烧”，立刻出现「番茄烧牛腩」：  
+- AI 提醒“买 200 g 牛腩即可”  
+- 菜篮子自动勾对家里剩余的番茄  
 - 收藏夹置顶“契合你减脂标签”的菜谱  
 全程 10 秒，像老妈在背后轻声嘱咐。
 
-**English**  
-Xiao Wang on his commute home opens “Mom, What’s for Dinner?” → taps “Seasonal Tomato” → taps “Weight-Loss”. Instantly he gets a **Tomato & Chicken Ball Set**:  
-- AI nudges “buy 200 g more chicken breast”  
-- Left-over onions are auto-ticked  
-- The recipe is pinned in favorites because it matches his “low-cal” tag  
-All in 10 s—like mom whispering behind him.
+**English/Current Demo**  
+At 6:30 p.m., Wandering Wan walks past the market, opens **“Mom, What’s for Dinner?”**, taps:  
+`Meats → Beef → Brisket → Braise` → instant card **Tomato-Braised Brisket**:
 
+- Recipe comes with Mom’s nagging & short intro  
+- Tap the card → shopping list of what to buy  
+- Swipe up the list → full cooking detail page  
+- Add to **“Today’s Menu”**  
+- Tick off items already bought  
+- Save to **“Favorites” (My Heart)**
+
+Smart-Mom then uses the profile you filled — name, age, height, weight, allergies, illnesses or goals like **“lose weight”** — to tailor meals for you:
+
+- Fitness & weight-loss set menus  
+- Food-therapy science bites  
+- Portions for one  
+- Quantities for many  
+- Tiny cooking hacks  
+- What to eat when sick  
+- And more
+
+---
+
+**Optimized Pitch**  
+Even faster, even smarter!  
+Same 10-second path: `Meats → Beef → Brisket → Braise` → **Tomato-Braised Brisket**:
+
+- AI nudge: *“Buy 200 g brisket”*  
+- Pantry auto-ticks tomatoes already at home  
+- Recipe pins to top of favorites, matching your **“weight-loss”** tag  
+Whole flow: **10 seconds** — like Mom whispering over your shoulder.
 ---
 
 ## 2. 核心能力 | 2. Key Features
@@ -100,24 +143,20 @@ All in 10 s—like mom whispering behind him.
 ---
 
 ## 3. 交互亮点 | 3. UX Highlights
-
+暂时没有完全优化的这么好（做了一部分）
 1. **3D Flip Card**  
    - 0.4 s 自然翻转；正面大图+营养，背面食材克数&缺料自动置灰  
    - Natural 0.4 s flip; front=photo+nutrition, back=ingredient list & missing items grayed out
 
-2. **Pinch to Zoom**  
-   - 菜谱宫格两指放大，老年用户也能看清小字  
-   - Recipe grid can be zoomed with two fingers, senior-friendly
-
-3. **Swipe Up Full-Screen**  
+2. **Swipe Up Full-Screen**  
    - 轻扫进入“步骤+视频”瀑布流，无需按钮  
    - Slide into step-text + user-video waterfall, no extra button
 
-4. **Fly to Basket**  
+3. **Fly to Basket**  
    - 加入菜单后食材图标沿贝塞尔曲线飞入篮子，haptic“咚”  
    - Icon flies along Bézier curve into wicker basket, haptic “thud”
 
-5. **Swipe Left to Delete**  
+4. **Swipe Left to Delete**  
    - 清单条目左滑出现垃圾桶，二次确认防误触  
    - List item left swipe shows trash can, double-check to avoid mis-deletion
 
